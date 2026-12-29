@@ -1,24 +1,33 @@
-# Smart Nautical Club
+# Smart Nautical Club — Qt Desktop App with Face Detection & Arduino
 
-A **C++ / Qt** desktop application designed to manage nautical club operations, combining multi-module management, **OpenCV** camera/face detection, **Arduino** integration, and PDF reporting.
+C++ / Qt desktop application to run a nautical club: members, staff, subscriptions, events, training sessions and equipment. It adds OpenCV face detection from the camera and Arduino hardware integration over a serial port.
 
-## Modules & Features
+> ESPRIT team project. ✏️ **To fill in:** the year, your role and the modules you built.
 
-- **Member Management (gestion_membre)** — Member registration, profiles, and PDF export (import_membre.pdf)
-- **Employee Management (gestion_employe)** — Staff records and administration
-- **Subscriptions (gestion_abonnement)** — Membership plans and subscription tracking
-- **Events (gestion_evenements)** — Event scheduling and PDF export (import_event.pdf)
-- **Training (gestion_formation)** — Training session management and history tracking
-- **Equipment (gestion_equipement_f)** — Nautical equipment inventory and tracking
-- **Computer Vision & Hardware** — Camera integration (camera.cpp) with Haar Cascade face detection and Arduino support (Arduino/)
+## Modules
 
-## Tech Stack
+- **Members** — registration, profiles, PDF export
+- **Employees** — staff records
+- **Subscriptions** — plans and tracking
+- **Events** — scheduling and PDF export
+- **Training** — sessions and history
+- **Equipment** — inventory of boats and gear
+- **Computer vision** — camera capture with Haar-cascade face detection (`camera.cpp`)
+- **Hardware** — Arduino integration over serial (`Arduino/`)
+- Statistics charts, search and sorting
 
-- **Language:** C++
-- **GUI Framework:** Qt (gestion_employe.pro, .ui forms)
-- **Computer Vision:** OpenCV (Haar Cascades)
-- **Hardware:** Arduino
+## Tech stack
+
+C++ · Qt (Widgets, SQL, Charts, Multimedia, SerialPort, PrintSupport) · OpenCV · Arduino · ODBC database
+
+## Run it locally
+
+1. Create an ODBC data source for the project database and set its name and credentials in `connection.cpp`.
+2. Open `gestion_employe.pro` in Qt Creator, with OpenCV installed and linked.
+3. Build and run. Connect the Arduino board on its serial port for the hardware features.
+
+> ✏️ **To fill in:** the database script and 2–3 screenshots.
 
 ## Author
 
-- **Mohamed Yassine Abidi** — [GitHub](https://github.com/Yacineeeen) · [LinkedIn](https://www.linkedin.com/in/mohamed-yassine-abidi/)
+**Mohamed Yassine Abidi** — [GitHub](https://github.com/Yacineeeen) · [LinkedIn](https://www.linkedin.com/in/mohamed-yassine-abidi/)
