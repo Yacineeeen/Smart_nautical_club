@@ -14,11 +14,13 @@ C++ / Qt desktop application to run a nautical club: members, staff, subscriptio
 
 ## 🎬 Demo
 
-> 📸 Screenshots and a demo video are on the way.
+| Login | Main menu |
+|---|---|
+| <img src="docs/screenshots/login.jpg" alt="Login"> | <img src="docs/screenshots/menu.jpg" alt="Main menu"> |
+| **Add an employee** | **Employee list** |
+| <img src="docs/screenshots/add-employee.jpg" alt="Add an employee"> | <img src="docs/screenshots/employee-list.jpg" alt="Employee list"> |
 
-<!-- ✏️ TO ADD from "Projects Github": 2–3 screenshots (docs/screenshots/), demo video or live link -->
-
-> ESPRIT team project. ✏️ **To fill in:** the year, your role and the modules you built.
+ESPRIT team project.
 
 ## Modules
 
@@ -42,7 +44,7 @@ C++ · Qt (Widgets, SQL, Charts, Multimedia, SerialPort, PrintSupport) · OpenCV
 2. Open `gestion_employe.pro` in Qt Creator, with OpenCV installed and linked.
 3. Build and run. Connect the Arduino board on its serial port for the hardware features.
 
-> ✏️ **To fill in:** the database script and 2–3 screenshots.
+> The database script is not included in this repository.
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
 
