@@ -6,7 +6,7 @@ C++ / Qt desktop application to run a nautical club: members, staff, subscriptio
 
 <img src="https://img.shields.io/badge/ESPRIT-Team_project-14B8A6?style=flat-square" alt="ESPRIT · Team project"> <img src="https://img.shields.io/badge/C%2B%2B-0B2233?style=flat-square&logo=cplusplus&logoColor=5EEAD4" alt="C++"> <img src="https://img.shields.io/badge/Qt-0B2233?style=flat-square&logo=qt&logoColor=5EEAD4" alt="Qt"> <img src="https://img.shields.io/badge/OpenCV-0B2233?style=flat-square&logo=opencv&logoColor=5EEAD4" alt="OpenCV"> <img src="https://img.shields.io/badge/Arduino-0B2233?style=flat-square&logo=arduino&logoColor=5EEAD4" alt="Arduino">
 
-[Demo](#-demo) · [Modules](#modules) · [Tech stack](#tech-stack) · [Run it locally](#run-it-locally)
+[Demo](#-demo) · [My part](#my-part-stock-management) · [Modules](#modules) · [Tech stack](#tech-stack) · [Run it locally](#run-it-locally)
 
 </div>
 
@@ -21,6 +21,16 @@ C++ / Qt desktop application to run a nautical club: members, staff, subscriptio
 | <img src="docs/screenshots/add-employee.jpg" alt="Add an employee"> | <img src="docs/screenshots/employee-list.jpg" alt="Employee list"> |
 
 ESPRIT team project.
+
+## My part: stock management
+
+I built the equipment and stock module (*gestion du stock*), in `gestion_equipement_f/`.
+
+- Add, edit, delete, search and sort equipment, with input validation
+- Track quantity, condition, availability, price and supplier
+- Record a member's purchase: the stock is updated and a PDF invoice is generated
+- Alert when an item runs out of stock
+- Quantity chart with Qt Charts, and QR code generation
 
 ## Modules
 
