@@ -1,6 +1,22 @@
+<div align="center">
+
 # Smart Nautical Club — Qt Desktop App with Face Detection & Arduino
 
 C++ / Qt desktop application to run a nautical club: members, staff, subscriptions, events, training sessions and equipment. It adds OpenCV face detection from the camera and Arduino hardware integration over a serial port.
+
+<img src="https://img.shields.io/badge/ESPRIT-Team_project-14B8A6?style=flat-square" alt="ESPRIT · Team project"> <img src="https://img.shields.io/badge/C%2B%2B-0B2233?style=flat-square&logo=cplusplus&logoColor=5EEAD4" alt="C++"> <img src="https://img.shields.io/badge/Qt-0B2233?style=flat-square&logo=qt&logoColor=5EEAD4" alt="Qt"> <img src="https://img.shields.io/badge/OpenCV-0B2233?style=flat-square&logo=opencv&logoColor=5EEAD4" alt="OpenCV"> <img src="https://img.shields.io/badge/Arduino-0B2233?style=flat-square&logo=arduino&logoColor=5EEAD4" alt="Arduino">
+
+[Demo](#-demo) · [Modules](#modules) · [Tech stack](#tech-stack) · [Run it locally](#run-it-locally)
+
+</div>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
+
+## 🎬 Demo
+
+> 📸 Screenshots and a demo video are on the way.
+
+<!-- ✏️ TO ADD from "Projects Github": 2–3 screenshots (docs/screenshots/), demo video or live link -->
 
 > ESPRIT team project. ✏️ **To fill in:** the year, your role and the modules you built.
 
@@ -28,6 +44,13 @@ C++ · Qt (Widgets, SQL, Charts, Multimedia, SerialPort, PrintSupport) · OpenCV
 
 > ✏️ **To fill in:** the database script and 2–3 screenshots.
 
-## Author
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
 
-**Mohamed Yassine Abidi** — [GitHub](https://github.com/Yacineeeen) · [LinkedIn](https://www.linkedin.com/in/mohamed-yassine-abidi/)
+<div align="center">
+
+**Mohamed Yassine Abidi** — Data Science & AI Engineering student at ESPRIT
+
+<a href="https://github.com/Yacineeeen"><img src="https://img.shields.io/badge/More_projects-0B2233?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="More projects"></a>
+<a href="https://www.linkedin.com/in/mohamed-yassine-abidi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+
+</div>
